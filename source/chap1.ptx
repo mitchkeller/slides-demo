@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<pretext>
+  <docinfo>
+    <macros>
+      \newcommand{\Z}{\mathbb{Z}}
+      \newcommand{\R}{\mathbb{R}}
+      \DeclareMathOperator{\lcm}{lcm}
+      \newcommand{\land}{\wedge}
+      \newcommand{\lor}{\vee}
+    </macros>
+  </docinfo>
+  <slideshow>
+    <title>MATH/COMP SCI 240</title>
+    
+    <subtitle>Introduction to Discrete Mathematics</subtitle>
+    <frontmatter>
+      <bibinfo>
+        <author>
+          <personname>
+            Mitchel T.
+            Keller </personname>
+            <institution>University of Wisconsin<ndash/>
+              Madison</institution>
+            </author>
+            <date>Spring 2025</date>
+          </bibinfo>
+          
+          <titlepage-items/>
+        </frontmatter>
+        
+        
+        <section>
+          <title>The Division Algorithm</title>
+          
+          
+          <slide>
+            <title>Multiples and Factors</title>
+            
+            <p>
+              <dl>
+                <li>
+                  <title>Multiple</title>
+                  
+                  <p component="b">
+                    <nbsp/>
+                  </p>
+                  
+                  <p component="a">
+                    <m>y</m> is said to be a multiple of <m>x</m>
+                  </p>
+                </li>
+                
+                <li>
+                  <title>Divisor</title>
+                  
+                  <p component="b">
+                    <nbsp/>
+                  </p>
+                  
+                  <p component="a">
+                    <m>x</m> is said to be a divisor or factor of <m>y</m>
+                  </p>
+                </li>
+              </dl>
+            </p>
+            
+            <example>
+              <p>
+                <ul>
+                  <li>
+                    <p>
+                      <m>3\mid 6</m> since <m component="a">6=2\cdot 3</m>
+                    </p>
+                  </li>
+                  
+                  <li>
+                    <p>
+                      <m>5\mid 15</m> since <m component="a">15=3\cdot 5</m>
+                    </p>
+                  </li>
+                  
+                  <li>
+                    <p>
+                      <m>2\nmid 7</m> since <m component="a">7\neq 2\cdot k, k\in\Z</m>
+                    </p>
+                  </li>
+                </ul>
+              </p>
+            </example>
+          </slide> 
+          
+          <slide>
+            <title>Activity</title>
+            
+            <p>
+              Are the following true or false?
+              <ol marker="(a)">
+                <li>
+                  <p>
+                    <m>2\mid 0</m>
+                  </p>
+                  
+                  <p component="a">
+                    True since <m>0=0\cdot 2</m>
+                  </p>
+                </li>
+                
+                <li>
+                  <p>
+                    <m>3\mid 11</m>
+                  </p>
+                  
+                  <p component="a">
+                    False since <m>11\neq 3\cdot k</m> for any integer <m>k</m>
+                  </p>
+                </li>
+                
+                <li>
+                  <p>
+                    <m>5\mid (20 + 15)</m>
+                  </p>
+                  
+                  <p component="a">
+                    True since <m>20+15=35</m> and <m>35=5\cdot 7</m>
+                  </p>
+                </li>
+                
+                <li>
+                  <p>
+                    <m>20\mid 4</m>
+                  </p>
+                  
+                  <p component="a">
+                    False since <m>4\neq 20\cdot k</m> for any integer <m>k</m>
+                  </p>
+                </li>
+                
+                <li>
+                  <p>
+                    <m>-3\mid 9</m>
+                  </p>
+                  
+                  <p component="a">
+                    True since <m>9=(-3)(-3)</m>
+                  </p>
+                </li>
+              </ol>
+            </p>
+          </slide>
+          <slide>
+            <title>Linear Combinations</title>
+            <theorem >
+              <statement>
+                <p>
+                  Let <m>x</m>, <m>y</m>, and <m>z</m> be integers. If <m>x\mid y</m> and <m>x\mid z</m>, then <m component="b"><fillin characters="8" /></m><m component="a">x\mid (sy+tz)</m> for any integers <m>s</m> and <m>t</m>.
+                </p>
+              </statement>
+            </theorem>
+            <example>
+              <p>
+                <m>3\mid 6</m> and <m>3\mid 9</m>. What about <m>6+9</m> and <m>2\cdot 6+3\cdot 9</m>?
+              </p>
+              <p component="a">
+                We have <m>3\mid (6+9)</m> since <m>3\mid 15</m>. Also, <m>2\cdot 6+3\cdot 9 = 12+27=39</m>, and we also have <m>3\mid 39</m>. 
+              </p>
+            </example>
+          </slide>
+        </section>
+      </slideshow>
+    </pretext>
