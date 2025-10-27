@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" id="diagram" width="260" height="260">
+  <defs>
+    <clipPath id="clipPath-0">
+      <rect x="5.0" y="5.0" width="250.0" height="250.0"/>
+    </clipPath>
+    <clipPath id="clipPath-1">
+      <rect x="5.0" y="5.0" width="250.0" height="250.0"/>
+    </clipPath>
+    <clipPath id="clipPath-2">
+      <rect x="5.0" y="5.0" width="250.0" height="250.0"/>
+    </clipPath>
+  </defs>
+  <g id="g-0">
+    <path id="path-0" d="M 230.0 130.0 Q 210.9 105.0 191.8 80.0 Q 172.7 55.0 153.6 30.0" stroke="black" stroke-width="2" stroke-dasharray="none" fill="none" clip-path="url(#clipPath-2)"/>
+    <path id="path-1" d="M 230.0 130.0 Q 210.9 155.0 191.8 180.0 Q 172.7 205.0 153.6 230.0" stroke="black" stroke-width="2" stroke-dasharray="none" fill="none" clip-path="url(#clipPath-2)"/>
+    <path id="path-2" d="M 230.0 130.0 Q 216.2 130.0 202.4 130.0 Q 188.5 130.0 174.7 130.0" stroke="black" stroke-width="2" stroke-dasharray="none" fill="none" clip-path="url(#clipPath-2)"/>
+    <path id="path-3" d="M 153.6 30.0 Q 122.7 39.6 91.8 49.1 Q 60.9 58.6 30.0 68.2" stroke="black" stroke-width="2" stroke-dasharray="none" fill="none" clip-path="url(#clipPath-2)"/>
+    <path id="path-4" d="M 153.6 30.0 Q 149.3 42.5 145.1 55.0 Q 140.8 67.5 136.5 80.0" stroke="black" stroke-width="2" stroke-dasharray="none" fill="none" clip-path="url(#clipPath-2)"/>
+    <path id="path-5" d="M 30.0 68.2 Q 30.0 99.1 30.0 130.0 Q 30.0 160.9 30.0 191.8" stroke="black" stroke-width="2" stroke-dasharray="none" fill="none" clip-path="url(#clipPath-2)"/>
+    <path id="path-6" d="M 30.0 68.2 Q 41.2 75.9 52.4 83.7 Q 63.5 91.4 74.7 99.1" stroke="black" stroke-width="2" stroke-dasharray="none" fill="none" clip-path="url(#clipPath-2)"/>
+    <path id="path-7" d="M 30.0 191.8 Q 60.9 201.4 91.8 210.9 Q 122.7 220.4 153.6 230.0" stroke="black" stroke-width="2" stroke-dasharray="none" fill="none" clip-path="url(#clipPath-2)"/>
+    <path id="path-8" d="M 30.0 191.8 Q 41.2 184.1 52.4 176.3 Q 63.5 168.6 74.7 160.9" stroke="black" stroke-width="2" stroke-dasharray="none" fill="none" clip-path="url(#clipPath-2)"/>
+    <path id="path-9" d="M 153.6 230.0 Q 149.3 217.5 145.1 205.0 Q 140.8 192.5 136.5 180.0" stroke="black" stroke-width="2" stroke-dasharray="none" fill="none" clip-path="url(#clipPath-2)"/>
+    <path id="path-10" d="M 174.7 130.0 Q 149.7 122.3 124.7 114.6 Q 99.7 106.8 74.7 99.1" stroke="black" stroke-width="2" stroke-dasharray="none" fill="none" clip-path="url(#clipPath-2)"/>
+    <path id="path-11" d="M 174.7 130.0 Q 149.7 137.7 124.7 145.4 Q 99.7 153.2 74.7 160.9" stroke="black" stroke-width="2" stroke-dasharray="none" fill="none" clip-path="url(#clipPath-2)"/>
+    <path id="path-12" d="M 136.5 80.0 Q 121.1 100.2 105.6 120.5 Q 90.2 140.7 74.7 160.9" stroke="black" stroke-width="2" stroke-dasharray="none" fill="none" clip-path="url(#clipPath-2)"/>
+    <path id="path-13" d="M 136.5 80.0 Q 136.5 105.0 136.5 130.0 Q 136.5 155.0 136.5 180.0" stroke="black" stroke-width="2" stroke-dasharray="none" fill="none" clip-path="url(#clipPath-2)"/>
+    <path id="path-14" d="M 74.7 99.1 Q 90.2 119.3 105.6 139.5 Q 121.1 159.8 136.5 180.0" stroke="black" stroke-width="2" stroke-dasharray="none" fill="none" clip-path="url(#clipPath-2)"/>
+  </g>
+  <g id="g-1">
+    <circle id="circle-0" cx="230.0" cy="130.0" r="10" stroke="black" stroke-width="1" fill="#fcf"/>
+    <circle id="circle-1" cx="153.6" cy="30.0" r="10" stroke="black" stroke-width="1" fill="#fcf"/>
+    <circle id="circle-2" cx="30.0" cy="68.2" r="10" stroke="black" stroke-width="1" fill="#fcf"/>
+    <circle id="circle-3" cx="30.0" cy="191.8" r="10" stroke="black" stroke-width="1" fill="#fcf"/>
+    <circle id="circle-4" cx="153.6" cy="230.0" r="10" stroke="black" stroke-width="1" fill="#fcf"/>
+    <circle id="circle-5" cx="174.7" cy="130.0" r="10" stroke="black" stroke-width="1" fill="#fcf"/>
+    <circle id="circle-6" cx="136.5" cy="80.0" r="10" stroke="black" stroke-width="1" fill="#fcf"/>
+    <circle id="circle-7" cx="74.7" cy="99.1" r="10" stroke="black" stroke-width="1" fill="#fcf"/>
+    <circle id="circle-8" cx="74.7" cy="160.9" r="10" stroke="black" stroke-width="1" fill="#fcf"/>
+    <circle id="circle-9" cx="136.5" cy="180.0" r="10" stroke="black" stroke-width="1" fill="#fcf"/>
+  </g>
+</svg>
